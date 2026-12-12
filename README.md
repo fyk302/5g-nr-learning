@@ -42,7 +42,8 @@ See [the complete 16-week roadmap](docs/16-week-roadmap.md) and the [day-by-day 
 ├── docs/
 │   ├── 16-week-roadmap.md
 │   ├── 3gpp-spec-guide.md
-│   └── repository-workflow.md
+│   ├── repository-workflow.md
+│   └── daily-study-plan.md
 ├── notes/
 │   ├── README.md
 │   └── daily-logs/

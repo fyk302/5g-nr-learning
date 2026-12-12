@@ -1,0 +1,34 @@
+# MATLAB
+*.asv
+*.m~
+*.mex*
+slprj/
+codegen/
+*.slxc
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# GNU Radio / generated artifacts
+*.grc~
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large generated data (commit selected CSV summaries and plots explicitly)
+*.mat
+*.bin
+*.dat
+*.raw
+*.wav
+
+# Allow lightweight experiment summaries when needed
+!experiments/**/results.csv

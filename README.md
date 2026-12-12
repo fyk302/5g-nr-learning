@@ -53,6 +53,7 @@ See [the complete 16-week roadmap](docs/16-week-roadmap.md) and the [day-by-day 
 ├── experiments/
 │   └── README.md
 └── templates/
+    ├── daily-learning-log-template.md
     ├── weekly-note-template.md
     └── experiment-template.md
 ```

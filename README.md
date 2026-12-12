@@ -32,7 +32,7 @@ The first learning cycle focuses on the NR physical layer and link-level process
 15. GNU Radio / SDR implementation concepts
 16. Integrated NR link-level mini-project
 
-See [the complete 16-week roadmap](docs/16-week-roadmap.md).
+See [the complete 16-week roadmap](docs/16-week-roadmap.md) and the [day-by-day 16-week study plan](docs/daily-study-plan.md).
 
 ## Repository structure
 
